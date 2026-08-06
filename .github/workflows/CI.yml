@@ -42,4 +42,9 @@ jobs:
             - name: Create Report
               run: |
                 echo "Python CI completed sucessfully" > report.txt
-                
+
+            - name: Upload Artifacts
+              uses: actions/upload-artifact@v4
+              with: 
+                name: TestReport
+                path: report.txt
