@@ -38,3 +38,8 @@ jobs:
             - name: Run unit test
               run: |
                 pytest
+
+            - name: Create Report
+              run: |
+                echo "Python CI completed sucessfully" > report.txt
+                
